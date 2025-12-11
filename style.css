@@ -1,0 +1,370 @@
+@import url(https://fonts.googleapis.com/css?family=Lato:100,300,400);
+
+/* css Zen Garden default style v1.02 */
+/* css released under Creative Commons License - http://creativecommons.org/licenses/by-nc-sa/1.0/  */
+
+/* This file based on 'Tranquille' by Dave Shea */
+/* You may use this file as a foundation for any new work, but you may find it easier to start from scratch. */
+/* Not all elements are defined in this file, so you'll most likely want to refer to the xhtml as well. */
+
+/* Your images should be linked as if the CSS file sits in the same folder as the images. ie. no paths. */
+
+
+/* basic elements */
+html {
+	margin: 0;
+	padding: 0;
+	}
+body { 
+	font-family: 'Lato', sans-serif;
+	line-height: 1.88889;
+	color: #b3aca7; 
+	background: #e2dedb; 
+	margin: 0; 
+	padding: 0;
+	}
+p { 
+	margin-top: 0; 
+	text-align: justify;
+	color: #726659;
+	}
+h1, h2, h3 { 
+	font-family: 'Lato', sans-serif;
+	letter-spacing: 7px; 
+	margin-bottom: 0; 
+	color: #b3aca7;
+	}
+h3 {
+	font-size: 1.4em;
+	letter-spacing: 3px;
+	}
+a:link { 
+	font-weight: normal; 
+	text-decoration: none; 
+	color: #726659;
+	transition: all 0.3s ease-in-out;
+	-webkit-transition: all 0.3s ease-in-out;
+	-moz-transition: all 0.3s ease-in-out;
+	-ms-transition: all 0.3s ease-in-out;
+	}
+a:visited { 
+	font-weight: normal; 
+	text-decoration: none; 
+	color: #726659;
+	}
+a:hover, a:focus, a:active { 
+	text-decoration: none; 
+	color: #b3aca7;
+	}
+abbr {
+	border-bottom: none;
+	}
+
+
+/* specific divs */
+.page-wrapper { 
+	background: transparent; 
+	padding: 0;  
+	margin: 0; 
+	position: relative;
+	}
+
+.intro { 
+	min-width: 470px;
+	width: 100%;
+	}
+
+header {
+	position: relative;
+	margin: 100px 0 25px 0;
+	font-size: 2.3em;
+	text-align: center;
+	letter-spacing: 7px;
+	padding-top: 0;
+	height: auto;
+	}
+header h1 { 
+	background: transparent;
+	margin-top: 0;
+	display: block;
+	width: auto;
+	height: auto;
+	float: none;
+	text-indent: 0;
+	white-space: normal;
+	overflow: visible;
+	color: #b3aca7;
+	}
+header h2 { 
+	background: transparent; 
+	margin-top: 10px; 
+	margin-bottom: 0; 
+	width: auto; 
+	height: auto; 
+	float: none;
+	text-indent: 0;
+	white-space: normal;
+	overflow: visible;
+	color: #b3aca7;
+	font-size: 0.6em;
+	letter-spacing: 5px;
+	}
+
+.summary {
+	clear: both; 
+	margin: 50px auto; 
+	width: 500px; 
+	float: none;
+	}
+.summary p {
+	font-family: 'Lato', sans-serif;
+	font-size: 0.875em;
+	text-align: center;
+	color: #726659;
+	}
+
+.preamble {
+	clear: both; 
+	padding: 0;
+	margin: 50px auto;
+	width: 500px;
+	}
+.supporting {	
+	padding: 0; 
+	margin: 50px auto;
+	width: 500px;
+	}
+.supporting > div {
+	margin-bottom: 50px;
+	}
+
+footer { 
+	text-align: center; 
+	margin: 100px 0 50px 0;
+	}
+footer a:link, footer a:visited { 
+	margin-right: 20px; 
+	color: #726659;
+	}
+footer a:hover {
+	color: #b3aca7;
+	}
+
+.sidebar {
+	margin: 50px auto; 
+	position: relative; 
+	top: 0; 
+	right: 0;
+	width: 500px;
+	}
+.sidebar .wrapper { 
+	font-family: 'Lato', sans-serif;
+	font-size: 0.875em;
+	background: transparent; 
+	padding: 0; 
+	margin-top: 0; 
+	width: 500px; 
+	}
+.sidebar h3.select { 
+	background: transparent; 
+	margin: 0 0 10px 0; 
+	width: auto; 
+	height: auto; 
+	text-indent: 0;
+	white-space: normal;
+	overflow: visible;
+	color: #b3aca7;
+	letter-spacing: 3px;
+	}
+.sidebar h3.archives { 
+	background: transparent; 
+	margin: 25px 0 10px 0; 
+	width: auto; 
+	height: auto; 
+	text-indent: 0;
+	white-space: normal;
+	overflow: visible;
+	color: #b3aca7;
+	letter-spacing: 3px;
+	}
+.sidebar h3.resources { 
+	background: transparent; 
+	margin: 25px 0 10px 0; 
+	width: auto; 
+	height: auto; 
+	text-indent: 0;
+	white-space: normal;
+	overflow: visible;
+	color: #b3aca7;
+	letter-spacing: 3px;
+	}
+
+
+.sidebar ul {
+	margin: 0;
+	padding: 0;
+	}
+.sidebar li {
+	line-height: 1.8em; 
+	background: transparent; 
+	display: block; 
+	padding: 0; 
+	margin-bottom: 8px;
+	list-style-type: none;
+	}
+.sidebar li a:link {
+	color: #726659;
+	}
+.sidebar li a:visited {
+	color: #726659;
+	}
+.sidebar li a:hover {
+	color: #b3aca7;
+	}
+
+
+.extra1, .extra2, .extra3, .extra4, .extra5, .extra6 {
+	background: transparent; 
+	position: static; 
+	width: 0; 
+	height: 0;
+	display: none;
+	}
+
+/* Form input styling (matching minimalistic form) */
+input::-webkit-input-placeholder, textarea::-webkit-input-placeholder {
+	color: #aca49c;
+	font-size: 0.875em;
+}
+
+input:focus::-webkit-input-placeholder, textarea:focus::-webkit-input-placeholder {
+	color: #bbb5af;
+}
+
+input::-moz-placeholder, textarea::-moz-placeholder {
+	color: #aca49c;
+	font-size: 0.875em;
+}
+
+input:focus::-moz-placeholder, textarea:focus::-moz-placeholder {
+	color: #bbb5af;
+}
+
+input::placeholder, textarea::placeholder {
+	color: #aca49c;
+	font-size: 0.875em;
+}
+
+input:focus::placeholder, textarea:focus::placeholder {
+	color: #bbb5af;
+}
+
+input::-ms-placeholder, textarea::-ms-placeholder {
+	color: #aca49c;
+	font-size: 0.875em;
+}
+
+input:focus::-ms-placeholder, textarea:focus::-ms-placeholder {
+	color: #bbb5af;
+}
+
+/* on hover placeholder */
+input:hover::-webkit-input-placeholder, textarea:hover::-webkit-input-placeholder {
+	color: #e2dedb;
+	font-size: 0.875em;
+}
+
+input:hover:focus::-webkit-input-placeholder, textarea:hover:focus::-webkit-input-placeholder {
+	color: #cbc6c1;
+}
+
+input:hover::-moz-placeholder, textarea:hover::-moz-placeholder {
+	color: #e2dedb;
+	font-size: 0.875em;
+}
+
+input:hover:focus::-moz-placeholder, textarea:hover:focus::-moz-placeholder {
+	color: #cbc6c1;
+}
+
+input:hover::placeholder, textarea:hover::placeholder {
+	color: #e2dedb;
+	font-size: 0.875em;
+}
+
+input:hover:focus::placeholder, textarea:hover:focus::placeholder {
+	color: #cbc6c1;
+}
+
+input:hover::-ms-placeholder, textarea:hover::-ms-placeholder {
+	color: #e2dedb;
+	font-size: 0.875em;
+}
+
+input:hover:focus::-ms-placeholder, textarea:hover:focus::-ms-placeholder {
+	color: #cbc6c1;
+}
+
+input {
+	font-family: 'Lato', sans-serif;
+	font-size: 0.875em;
+	width: 470px;
+	height: 50px;
+	padding: 0px 15px 0px 15px;
+	background: transparent;
+	outline: none;
+	color: #726659;
+	border: solid 1px #b3aca7;
+	border-bottom: none;
+	transition: all 0.3s ease-in-out;
+	-webkit-transition: all 0.3s ease-in-out;
+	-moz-transition: all 0.3s ease-in-out;
+	-ms-transition: all 0.3s ease-in-out;
+}
+
+input:hover {
+	background: #b3aca7;
+	color: #e2dedb;
+}
+
+textarea {
+	width: 470px;
+	max-width: 470px;
+	height: 110px;
+	max-height: 110px;
+	padding: 15px;
+	background: transparent;
+	outline: none;
+	color: #726659;
+	font-family: 'Lato', sans-serif;
+	font-size: 0.875em;
+	border: solid 1px #b3aca7;
+	transition: all 0.3s ease-in-out;
+	-webkit-transition: all 0.3s ease-in-out;
+	-moz-transition: all 0.3s ease-in-out;
+	-ms-transition: all 0.3s ease-in-out;
+}
+
+textarea:hover {
+	background: #b3aca7;
+	color: #e2dedb;
+}
+
+#submit, input[type="submit"] {
+	width: 502px;
+	padding: 0;
+	margin: -5px 0px 0px 0px;
+	font-family: 'Lato', sans-serif;
+	font-size: 0.875em;
+	color: #b3aca7;
+	outline: none;
+	cursor: pointer;
+	border: solid 1px #b3aca7;
+	border-top: none;
+	height: 50px;
+}
+
+#submit:hover, input[type="submit"]:hover {
+	color: #e2dedb;
+	background: #b3aca7;
+}
